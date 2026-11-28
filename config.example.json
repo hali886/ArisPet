@@ -1,0 +1,53 @@
+{
+  "watch_processes": [
+    "pycharm64",
+    "idea64",
+    "clion64",
+    "goland64",
+    "webstorm64",
+    "rider64",
+    "studio64",
+    "code",
+    "devenv",
+    "python",
+    "pythonw",
+    "node",
+    "javaw",
+    "navicat",
+    "heidisql",
+    "datagrip64"
+  ],
+  "match_cmdline": true,
+  "city": "",
+  "pet_height": 280,
+  "task_log_path": "",
+  "quick_launch": [
+    {
+      "name": "记事本",
+      "path": "notepad.exe"
+    },
+    {
+      "name": "计算器",
+      "path": "calc.exe"
+    }
+  ],
+  "task_detect_delay": 8,
+  "task_min_seconds": 15,
+  "task_ignore_processes": [],
+  "task_name_rules": [],
+  "deepseek_token": "",
+  "deepseek_api_key": "",
+  "night_mode": true,
+  "show_weather": true,
+  "show_status": true,
+  "show_task_card": true,
+  "show_music_card": true,
+  "enable_quick_panel": true,
+  "allow_notify": true,
+  "notify_on_task_done": true,
+  "fullscreen_fade": true,
+  "autostart": false,
+  "quiet": false,
+  "pet_state": "auto",
+  "pos": null
+}

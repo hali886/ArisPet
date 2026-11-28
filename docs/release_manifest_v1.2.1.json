@@ -1,0 +1,154 @@
+{
+  "version": "1.2.1",
+  "distribution": "source",
+  "baseline": "ArisPet_v1.1",
+  "created_utc": "2026-09-20T13:16:12.457228+00:00",
+  "entrypoint": "start_pet.bat",
+  "files": [
+    {
+      "path": "assets/animations/idle_sheet.png",
+      "size": 2597942,
+      "sha256": "80e30a6a53c9356a87dc043aaad3e9e0069172c21c63db49f46f0c6d87c7883c"
+    },
+    {
+      "path": "assets/animations/manifest.json",
+      "size": 3125,
+      "sha256": "b6568d914303820db8a4e0f7eb19851775a9f61345aeb1c42d770a52d89864be"
+    },
+    {
+      "path": "assets/animations/reactions/celebrate.png",
+      "size": 2610532,
+      "sha256": "1a7d67b060b671484b995d53e53c46726f3b69ccd7df97eb5d73c924fd8da96c"
+    },
+    {
+      "path": "assets/animations/reactions/drink.png",
+      "size": 2544357,
+      "sha256": "7adc3035c961da9a5ec8081044872b446359c8741955753cdfc2d2e17440bf6b"
+    },
+    {
+      "path": "assets/animations/reactions/error.png",
+      "size": 2638559,
+      "sha256": "4bac524814395e87cfeca9201870d1b6b76226b2881c3fe8770f90edd751e4c7"
+    },
+    {
+      "path": "assets/animations/reactions/poke.png",
+      "size": 2601982,
+      "sha256": "4ef03ca9fdfb4bf568e1a2aead6d0684824fddab50d1ee14a0e4ef48cc9c5341"
+    },
+    {
+      "path": "assets/animations/reactions/stretch.png",
+      "size": 2552020,
+      "sha256": "1d05dd35886b28fa6a96728a7c8a42a69123ef5260a5291ffcf44f1c2fe453e5"
+    },
+    {
+      "path": "assets/animations/reactions/think.png",
+      "size": 2624700,
+      "sha256": "63aabb63edf10e23127078fc65bc738feb22399f794f72bd7130616a0e56eecc"
+    },
+    {
+      "path": "assets/animations/work_sheet.png",
+      "size": 2609246,
+      "sha256": "834823060e98a7fba23f674b91fefa4292e8056ac85a5460bbb646e955270961"
+    },
+    {
+      "path": "assets/deepseek.svg",
+      "size": 3633,
+      "sha256": "a6a972765f694fe01a3cd9a563bce1bfcdb67d57e31d69ee0affd703a1c4f247"
+    },
+    {
+      "path": "assets/idle.png",
+      "size": 1951819,
+      "sha256": "05ed9d6b0a789572085f018dc9042bcfa7af2993856e962689ddc26f9b35ab64"
+    },
+    {
+      "path": "assets/work.png",
+      "size": 1885096,
+      "sha256": "38b813cf241109f5094f2b2952fe8374b845afc42fb4d59228f7b4f07090dee1"
+    },
+    {
+      "path": "bootstrap.py",
+      "size": 13259,
+      "sha256": "24cf2f051b750734adf23c87459e24e6a029ccd470a84d82095c8c2ed8e75a01"
+    },
+    {
+      "path": "config.json",
+      "size": 1033,
+      "sha256": "60fda39f0acc30fb9b5450917bd710df1467fa99a365eb7d9c724ca957f746c3"
+    },
+    {
+      "path": "FEATURES.md",
+      "size": 13329,
+      "sha256": "4be4f14b6e19516762bea79b609166e6d7da1065b24ad132d2fcf19e62836342"
+    },
+    {
+      "path": "lines.json",
+      "size": 12974,
+      "sha256": "0032c4ef5d7340a504742fc416517df5b461468b8c2445d745637253a42e750b"
+    },
+    {
+      "path": "main.py",
+      "size": 159211,
+      "sha256": "003e530839f767c72ca8cd9326439a3404e97fa389743e351c32bb85dbba745c"
+    },
+    {
+      "path": "music_watcher.py",
+      "size": 15904,
+      "sha256": "433416d0a0cdf6dea1ed9fd2eb45d1b2302e882e760a6fde7c09c9694bdd150e"
+    },
+    {
+      "path": "pet_animation.py",
+      "size": 10469,
+      "sha256": "5322f2f791d414b530782deed91aae931626f84ad901797cb5cc8362710881c8"
+    },
+    {
+      "path": "pet_reactions.py",
+      "size": 2026,
+      "sha256": "1edb2edeab0b2a44c927694508c28673c531250474d5f7bf08b9664f43d2f7ff"
+    },
+    {
+      "path": "pet_watchdog.py",
+      "size": 11317,
+      "sha256": "30f759007a2a53cd78f46bde237e15d12c4b9cf0c968484bc0c23dc8dd781be1"
+    },
+    {
+      "path": "qt_runtime.py",
+      "size": 3440,
+      "sha256": "9ed7bac2625e5e4f614dcc7ddca311b3ade8c5214ed4eddd13b36e36ebdb54ff"
+    },
+    {
+      "path": "repair_qt.bat",
+      "size": 274,
+      "sha256": "86f797f1f3e3421af9a64c1cc90eaaf83a0891ac846f5d0c6dc86b4299e3b7df"
+    },
+    {
+      "path": "services.py",
+      "size": 20940,
+      "sha256": "0b57d634d6dfcd9c09577e70b7ea0bfb109e2781051712c459c6744357f04c85"
+    },
+    {
+      "path": "start_pet.bat",
+      "size": 2259,
+      "sha256": "5ad1e4d55aa289235ec7a6146212d7bacd6ee77fb0842869681b3077da212c7d"
+    },
+    {
+      "path": "安装运行环境.bat",
+      "size": 4565,
+      "sha256": "7a4f60b23f30c05887ac54002ee839def012b4fe561739d145b6ce89383c57db"
+    },
+    {
+      "path": "收集日志.bat",
+      "size": 1720,
+      "sha256": "cb3ae1719629c73887ac6a1c2374e8bbb89f3bbaad0070036207c20f5946910a"
+    },
+    {
+      "path": "更新日志.md",
+      "size": 2026,
+      "sha256": "c188a83a95e364709f0428c4dca86bb75b37943ab7eaea53491c2c60c2b6f5f7"
+    },
+    {
+      "path": "用户使用说明.md",
+      "size": 11559,
+      "sha256": "117a14c2da4ca6072714319a4755f268d4327dc992a3159be08a021f5ce376f3"
+    }
+  ]
+}
